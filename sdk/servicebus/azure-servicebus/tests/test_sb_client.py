@@ -27,7 +27,6 @@ except ImportError:
     pass
 from azure.servicebus._transport._pyamqp_transport import PyamqpTransport
 
-from azure.common import AzureHttpError, AzureConflictHttpError
 from azure.core.credentials import AzureSasCredential, AzureNamedKeyCredential, AccessToken
 from azure.core.pipeline.policies import RetryMode
 from azure.mgmt.servicebus.models import AccessRights

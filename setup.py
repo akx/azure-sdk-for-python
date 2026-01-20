@@ -31,10 +31,6 @@ meta_package = ['azure-keyvault', 'azure-mgmt', 'azure', 'azure-storage']
 # content packages are packages that are not meta nor nspkg
 content_package = sorted([p for p in packages.keys() if p not in meta_package+nspkg_packages])
 
-# Move azure-common at the beginning, it's important this goes first
-content_package.remove("azure-common")
-content_package.insert(0, "azure-common")
-
 # Package final:
 if "install" in sys.argv:
     packages_for_installation = content_package

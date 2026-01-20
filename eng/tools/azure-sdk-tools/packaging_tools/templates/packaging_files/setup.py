@@ -82,7 +82,6 @@ setup(
         {%- if need_msrestazure %}
         "msrestazure>=0.4.32",
         {%- endif %}
-        "azure-common>=1.1",
         {%- if need_azurecore %}
         "azure-core>=1.35.0",
         {%- endif %}

@@ -20,10 +20,6 @@ def test_conda_config_retrieve():
             {
                 "package": "azure-mgmt-core",
                 "version": "1.5.0"
-            },
-            {
-                "package": "azure-common",
-                "version": "1.1.28"
             }
         ]
     }
